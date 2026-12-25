@@ -11,6 +11,14 @@
 
 Pursuiter is a revolutionary job board designed to enhance the job application process for both applicants and employers. By providing pre-application feedback, it ensures applicants are well-prepared, enhancing their chances for success. Additionally, by requiring applicants to meet minimum criteria set by employers, it guarantees that employers receive fewer, but more qualified applications.
 
+![A recruiter looking at a scored applicant](doc/screenshots/applicants.png)
+
+![A recruiter's postings](doc/screenshots/recruiter.png)
+
+![An applicant checking the status of an application](doc/screenshots/applicant.png)
+
+The people, jobs and AI scores in these screenshots are sample data.
+
 ## Installation
 
 ### Prerequisites
