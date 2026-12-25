@@ -1,5 +1,7 @@
 # CSCC01 Final Term Project - Pursuiter
 
+> This is the original course repository from summer 2024, kept as it was handed in. The maintained version, with security fixes, tests and a demo, is at [mohammadqassim12/Pursuiter](https://github.com/mohammadqassim12/Pursuiter). Do not deploy this one: its API has no permission checks.
+
 - [About Persuiter](#about-persuiter)
 - [Installation](#installation)
 - [Software Architecture](#software-architecture)
