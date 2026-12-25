@@ -51,6 +51,10 @@ mongod --dbpath=./data/db
 npm run dev
 ```
 
+### Settings
+
+The backend reads `backend/.env.development`: `MONGO_URI`, `DB_NAME`, `GEMINI_API_KEY` for AI feedback, and `GOOGLE_CLIENT_ID` for Google sign-in. The frontend reads `REACT_APP_GOOGLE_CLIENT_ID` from `frontend/.env`. These files are committed in this repository, so do not commit real keys in them.
+
 ### Run frontend
 
 Run `cd frontend` to navigate to the frontend directory.
